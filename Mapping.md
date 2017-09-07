@@ -3,7 +3,7 @@
 ## Grid
 * Like an LED Wall Panel
 *  Output
-*   Ordering - Ramping or Sawtooth (X, Y)
+* *   Ordering - Ramping or Sawtooth (X, Y)
 *   Start Point (Left / Right, Top / Bottom)
 *   Qty of Pixels (X, Y)
 *  Sampling
