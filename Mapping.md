@@ -2,17 +2,17 @@
 
 ## Grid
 * Like an LED Wall Panel
-** Output
-*** Ordering - Ramping or Sawtooth (X, Y)
-*** Start Point (Left / Right, Top / Bottom)
-*** Qty of Pixels (X, Y)
-** Sampling
-*** Start Point (X, Y)
-*** Qty of Pixels (X, Y)
-** Advanced
-*** Visualization of sample area
-*** Visualization of output order?
-*** Area of Influence for each individual point? for matching size of real life LED element...
+ * Output
+  * Ordering - Ramping or Sawtooth (X, Y)
+  * Start Point (Left / Right, Top / Bottom)
+  * Qty of Pixels (X, Y)
+ * Sampling
+  * Start Point (X, Y)
+  * Qty of Pixels (X, Y)
+ * Advanced
+  * Visualization of sample area
+  * Visualization of output order?
+  * Area of Influence for each individual point? for matching size of real life LED element...
 
 
 ## Point and Click
