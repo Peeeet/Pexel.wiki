@@ -2,7 +2,9 @@
 
 ## Grid
 * Like an LED Wall Panel
-* Output
+* Input TOP - background / raster
+* Output TOP - remap TOP (red / green)? or remapped raster?
+* Arrangement
   * Ordering - Ramping or Sawtooth (X, Y)
   * Start Point (Left / Right, Top / Bottom)
   * Qty of Pixels (X, Y)
@@ -11,8 +13,8 @@
   * Qty of Pixels (X, Y)
 * Advanced
   * Visualization of sample area
-  * Visualization of output order?
-  * Area of Influence for each individual point? for matching size of real life LED element...
+  * Visualization of arrangement order?
+  * Area of Influence for each individual point? for matching sizes of real life LED elements... maybe in non-linear mapping or maybe per mapping module aka done beforehand with resolution / fit TOPs
 
 
 ## Point and Click
