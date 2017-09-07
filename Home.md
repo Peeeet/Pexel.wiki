@@ -29,7 +29,7 @@
 
 ## Modifiers
 * Filters like displace, feedback, blur, recolor, etc...
-* Mapping Stuff...
+* [[Mapping Stuff...|Mapping]]
 * like a camera based spatial mapper
 * 3D Mapping? (probably have to be a whole other system of generators etc)
 
