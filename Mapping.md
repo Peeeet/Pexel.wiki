@@ -1,4 +1,4 @@
-# Mapping Methods
+# Mapping Modules
 
 ## Grid
 * Like an LED Wall Panel
