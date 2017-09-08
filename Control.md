@@ -1,6 +1,6 @@
 # Control
 
-* MIDI Input
+* MIDI Input (and Output?)
 * Audio Input
 * DMX Input?
 * Video Input??
