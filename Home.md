@@ -1,18 +1,18 @@
 # Pexel - "Escaped Pixels"
 
 ## Input
-### Control
+### [[Control|Control]]
 * MIDI Controller Input
 * DMX / Lighting Console Input
 * Touchscreen stuff (Panel Comps)
 * OSC Input?
 
 ### Source:
-* Audio
+* [[Audio|Audio]]
 * Camera
 * Video Device In
 
-## Generation
+## [[Generation|Generators]]
 ### Prime
 * Ramp
 * Noise
@@ -24,16 +24,16 @@
 * maybe Audio goes here?
 * and similar??
 
-### Complex (combinations)
+### Complex (combinations? presets?)
 * Waves - ramps with displace?
 
 ## Modifiers
-* Filters like displace, feedback, blur, recolor, etc...
+* [[Filters|Filters]] like displace, feedback, blur, recolor, etc...
 * [[Mapping Stuff...|Mapping]]
 * like a camera based spatial mapper
 * 3D Mapping? (probably have to be a whole other system of generators etc)
 
-## Outputs
+## [[Outputs|Outputs]]
 * OpenPixelControl - FadeCandy
 * Serial? - OctoWS
 * DMX - Art-Net and sACN
