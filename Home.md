@@ -3,6 +3,7 @@
 ## Input
 ### [[Control|Control]]
 * MIDI Controller Input
+  * [[APC40 Mk II|APC40II]]
 * DMX / Lighting Console Input
 * Touchscreen stuff (Panel Comps)
 * OSC Input?
