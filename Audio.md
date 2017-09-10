@@ -36,6 +36,8 @@ matched with
 * Amplitude
 * Time
 
+"Preset" Template:
+
 | Matrix | Frequency | Amplitude | Time |
 | ------ | --------- | --------- | ---- |
 | **tx** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
@@ -47,7 +49,7 @@ matched with
 | **gr** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
 | **bl** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
 
-Example (WIP) of Spectrum Bars "Preset"
+Example of Spectrum Bars "Preset":
 
 | Matrix | Frequency | Amplitude | Time |
 | ------ | --------- | --------- | ---- |
@@ -55,9 +57,7 @@ Example (WIP) of Spectrum Bars "Preset"
 | **sx** |           |           |      |
 | **ty** |           |           |      |
 | **sy** |           | 0-1 = 0-1 |      |
-| **in** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
-| **re** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
-| **gr** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
-| **bl** | 0-1 = 0-1 | 0-1 = 0-1 | 0101 |
-
-
+| **in** |           |           |      |
+| **re** |           |           |      |
+| **gr** |           |           |      |
+| **bl** |           |           |      |
