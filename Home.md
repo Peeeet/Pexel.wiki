@@ -1,7 +1,7 @@
 # Pexel - "Escaped Pixels"
 
 ## Input
-### [[Control|Control]]
+### [[CONtrol|Control]]
 * MIDI Controller Input
   * [[APC40 Mk II|APC40II]]
 * DMX / Lighting Console Input
@@ -13,7 +13,7 @@
 * Camera
 * Video Device In
 
-## [[Generation|Generators]]
+## [[GENeration|Generators]]
 ### Prime
 * Ramp
 * Noise
@@ -28,13 +28,13 @@
 ### Complex (combinations? presets?)
 * Waves - ramps with displace?
 
-## Modifiers
+## MODifiers
 * [[Filters|Filters]] like displace, feedback, blur, recolor, etc...
 * [[Mapping Stuff...|Mapping]]
 * like a camera based spatial mapper
 * 3D Mapping? (probably have to be a whole other system of generators etc)
 
-## [[Outputs|Outputs]]
+## [[OUTputs|Outputs]]
 
 Maybe this should also include mapping stuff...
 
