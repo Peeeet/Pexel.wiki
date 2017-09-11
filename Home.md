@@ -35,6 +35,9 @@
 * 3D Mapping? (probably have to be a whole other system of generators etc)
 
 ## [[Outputs|Outputs]]
+
+Maybe this should also include mapping stuff...
+
 * OpenPixelControl - FadeCandy
 * Serial? - OctoWS
 * DMX - Art-Net and sACN
