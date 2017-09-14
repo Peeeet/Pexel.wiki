@@ -37,15 +37,18 @@ probably a couple COMPs...
 # MIDI Commands Reference
 
 Can use either:
+
 `op('midiout1').send(0xF0, ..., 0xF7)` or
+
 `op('midiout1').sendExclusive(...)`
 
 Magic Packet:
 
 * Default Mode (Device Controls Banking):
 
-> `op('midiout1').send(0xF0, 0x47, 0x00, 0x29, 0x60, 0x00, 0x04, 0x40, 0x00, 0x00, 0x00, 0xF7)`
-> `   Decimal Equivs =  240    71     0    41    96     0     4    64     0     0     0   247 `
+> op('midiout1').send(0xF0, 0x47, 0x00, 0x29, 0x60, 0x00, 0x04, 0x40, 0x00, 0x00, 0x00, 0xF7)
+
+>    Decimal Equivs =  240    71     0    41    96     0     4    64     0     0     0   247 
 
 * No Banking:
 
