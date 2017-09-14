@@ -48,7 +48,7 @@ Magic Packet:
 
 `    op('midiout1').send(0xF0, 0x47, 0x00, 0x29, 0x60, 0x00, 0x04, 0x40, 0x00, 0x00, 0x00, 0xF7)
 
-    Decimal Equivs =     240    71     0    41    96     0     4    64     0     0     0   247 `
+    Decimal Equivs =  240    71     0    41    96     0     4    64     0     0     0   247 
 
 * No Banking:
 
