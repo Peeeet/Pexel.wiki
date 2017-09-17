@@ -45,12 +45,14 @@ Knobs MIDI (aka MIDI CC?):
 Track Knobs
 
 Set Value: (indicator position)
+
 | Track |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
 | ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0xHEX | 0x30 | 0x31 | 0x32 | 0x33 | 0x34 | 0x35 | 0x36 | 0x37 |
 |  Deci |   48 |   49 |   50 |   51 |   52 |   53 |   54 |   55 |
 
 Set Mode: (indicator style) 0=Off, 1=Single, 2=Volume, 3=Pan
+
 |  Knob |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
 | ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0xHEX | 0x38 | 0x39 | 0x3A | 0x3B | 0x3C | 0x3D | 0x3E | 0x3F |
@@ -60,12 +62,14 @@ Device Knobs
 MIDI Channel 0-7 = Track Number 1-8, MIDI Channel 8 = Master
 
 Set Value: (indicator position)
+
 |  Knob |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
 | ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0xHEX | 0x10 | 0x11 | 0x12 | 0x13 | 0x14 | 0x15 | 0x16 | 0x17 |
 |  Deci |   16 |   17 |   18 |   19 |   20 |   21 |   22 |   23 |
 
 Set Mode: (indicator style) 0=Off, 1=Single, 2=Volume, 3=Pan
+
 |  Knob |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
 | ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0xHEX | 0x18 | 0x19 | 0x1A | 0x1B | 0x1C | 0x1D | 0x1E | 0x1F |
