@@ -57,14 +57,15 @@ Magic Packet:
 
 
 
+SysEx Start = 0xF0 / 240
+SysEx End = 0xF7 / 247
 
 
 
-
-| SysX | Manu | DvID | MdID | MTyp | szMS | szLS | CNFG | verH | verL | bgfx | SysX |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 0xF0 | 0x47 | 0x00 | 0x29 | 0x60 | 0x00 | 0x04 | 0x40 | 0x00 | 0x00 | 0x00 | 0xF7 |
-|  240 |   71 |    0 |   41 |   96 |    0 |    4 |   64 |    0 |    0 |    0 |  247 |
+| Manu | DvID | MdID | MTyp | szMS | szLS | CNFG | verH | verL | bgfx |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 0x47 | 0x00 | 0x29 | 0x60 | 0x00 | 0x04 | 0x40 | 0x00 | 0x00 | 0x00 |
+|   71 |    0 |   41 |   96 |    0 |    4 |   64 |    0 |    0 |    0 |
 
 
 
