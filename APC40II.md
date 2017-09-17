@@ -24,6 +24,54 @@ should probably be individual Out CHOP for each function?
 * Out 2 - Buttons
 * Out 1 - Fader
 
+# Device Knobs
+
+Current Version: uses mode 0x40, allows config of LED feedback and Math CHOP remapping
+Uses Logic CHOPs, need to switch to CHOP Executes? Python
+
+LED Configs: Off, Single, Volume Style, Pan Style
+
+Probably should limit to Off, Volume, Pan.  Single is sometimes hard to see around the knob.
+
+Also has buttons to reset all LED modes and reset knob positions (out, half, full) troubles getting UI to update with knobs.  More Python
+
+## Sending MIDI to the APC40MK2:
+
+Knobs MIDI (aka MIDI CC?):
+* 0xB# where # = MIDI Channel (0-8 aka which track)
+* 0x## where ## = Control ID (aka which knob)
+* 0x## where ## = Control Value
+
+Track Knobs
+
+Set Value: (indicator position)
+| Track |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
+| ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 0xHEX | 0x30 | 0x31 | 0x32 | 0x33 | 0x34 | 0x35 | 0x36 | 0x37 |
+|  Deci |   48 |   49 |   50 |   51 |   52 |   53 |   54 |   55 |
+
+Set Mode: (indicator style) 0=Off, 1=Single, 2=Volume, 3=Pan
+|  Knob |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
+| ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 0xHEX | 0x38 | 0x39 | 0x3A | 0x3B | 0x3C | 0x3D | 0x3E | 0x3F |
+|  Deci |   56 |   57 |   58 |   59 |   60 |   61 |   62 |   63 |
+
+Device Knobs
+MIDI Channel 0-7 = Track Number 1-8, MIDI Channel 8 = Master
+
+Set Value: (indicator position)
+|  Knob |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
+| ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 0xHEX | 0x10 | 0x11 | 0x12 | 0x13 | 0x14 | 0x15 | 0x16 | 0x17 |
+|  Deci |   16 |   17 |   18 |   19 |   20 |   21 |   22 |   23 |
+
+Set Mode: (indicator style) 0=Off, 1=Single, 2=Volume, 3=Pan
+|  Knob |    1 |    2 |    3 |    4 |    5 |    6 |    7 |    8 |
+| ----- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 0xHEX | 0x18 | 0x19 | 0x1A | 0x1B | 0x1C | 0x1D | 0x1E | 0x1F |
+|  Deci |   24 |   25 |   26 |   27 |   28 |   29 |   30 |   31 |
+
+
 # Clip Buttons
 color coding - maybe based on connected module?
 
