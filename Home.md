@@ -4,6 +4,9 @@
 ### [[CONtrol|Control]]
 * MIDI Controller Input
   * [[APC40 Mk II|APC40II]]
+  * Behringer X-Touch
+  * Korg NanoKontrol
+  * Akai MIDImix
 * DMX / Lighting Console Input
 * Touchscreen stuff (Panel Comps)
 * OSC Input?
@@ -18,28 +21,30 @@
 * Ramp
 * Noise
 * Particles
-* Lines?
-* Shapes?
-
-### Sourced?
-* maybe Audio goes here?
-* and similar??
+* Lines? (aka Bars / rectangles)
+* Shapes? (aka point sprites?  or tiled circle-polys / rectangles?  or instanced flat geo??)
+* Audio ( waveform or spectrum based)
 
 ### Complex (combinations? presets?)
-* Waves - ramps with displace?
+* Waves (aka Pulses) - ramps with displace?
 
-## MODifiers
-* [[Filters|Filters]] like displace, feedback, blur, recolor, etc...
-* [[Mapping Stuff...|Mapping]]
-* like a camera based spatial mapper
-* 3D Mapping? (probably have to be a whole other system of generators etc)
+## MODifiers aka [[Filters|Filters]]
+* colorize (using lookup?)
+* displace
+  * noisy
+  * stretch / easing (maybe remap?)
+* feedback
+* blur
+* edge detect
+* optical flow?
 
 ## [[OUTputs|Outputs]]
-
-Maybe this should also include mapping stuff...
-
+* [[Mapping Stuff...|Mapping]]
+  * grids / arrays (h/v, swap/flip, zigzag
+  * re-positioning and scaling
+  * Camera based XY mapping (also blob track?)
 * OpenPixelControl - FadeCandy
 * Serial? - OctoWS
 * DMX - Art-Net and sACN
-* Video...
+* Video Out...
 
