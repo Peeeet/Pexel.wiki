@@ -2,6 +2,7 @@
 
 ## [[Componentization|Componentization]]
 Generally... Components should be 400x300 (container default in TD) and can have up to 6 CHOP inputs for control
+
 I think.
 
 ## Input
