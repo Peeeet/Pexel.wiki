@@ -11,6 +11,7 @@ Also Panel Stuff maybe
 
 ## Apc40MK2
 8 Strips / Channels / Slots?
+
 ** Fader
 ** Buttons (squishy)
 *** Select (Channel #)
