@@ -1,5 +1,9 @@
 # Pexel - "Escaped Pixels"
 
+## [[Componentization|Componentization]]
+Generally... Components should be 400x300 (container default in TD) and can have up to 6 CHOP inputs for control
+I think.
+
 ## Input
 ### [[CONtrol|Control]]
 * MIDI Controller Input
@@ -40,7 +44,7 @@
 
 ## [[OUTputs|Outputs]]
 * [[Mapping Stuff...|Mapping]]
-  * grids / arrays (h/v, swap/flip, zigzag
+  * grids / arrays (h/v, swap/flip, zigzag)
   * re-positioning and scaling
   * Camera based XY mapping (also blob track?)
 * OpenPixelControl - FadeCandy
