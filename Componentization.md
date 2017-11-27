@@ -1,12 +1,11 @@
-Components should be
-* 400x300 Container (for interaction purposes)
-  * 100x300 on left side for controls / inputs
-    * allows for 12 50x50 buttons or 100x25 sliders / fields
-    * each of six 100x50 sections should maybe delineate purpose of input that is to the left of it
-  * 300x300 remaining for preview window
-    * 256x256 Preview Container in middle (at 122,22) with black and white borders
-    * Can allow direct X/Y U/V interaction (center point?)
-    * Can switch between output and diagnostic (blue borders) preview?
+Components should be 400x300 Container (for interaction purposes)
+* 100x300 on left side for controls / inputs
+  * allows for 12 50x50 buttons or 100x25 sliders / fields
+  * each of six 100x50 sections should maybe delineate purpose of input that is to the left of it
+* 300x300 remaining for preview window
+  * 256x256 Preview Container in middle (at 122,22) with black and white borders
+  * Can allow direct X/Y U/V interaction (center point?)
+  * Can switch between output and diagnostic (blue borders) preview?
 
 
 Components should probably have (in relation to Controllers):
