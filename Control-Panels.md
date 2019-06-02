@@ -5,11 +5,11 @@ Grey in 3 shades?:
 * 75%
 
 or in 4 shades?:
-*   0% - 000
-*  20% - 051
-*  40% - 102
-*  60% - 153
-*  80% - 204
+* 0% - 000
+* 20% - 051
+* 40% - 102
+* 60% - 153
+* 80% - 204
 * 100% - 255
 
 Don't use colors for indicators? Save color for external attributes.
