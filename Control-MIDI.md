@@ -8,4 +8,4 @@ I propose that the channel name (coming from MIDI IN) should never be changed an
 ## Scaling Control Values
 Should values immediately be scaled to 0-1?  I think values should be left raw as long as possible, only scaling as last step before scaling needed?
 
-Some instances might need 0>1, some might need -1>1, some might need other arbitrary value ranges.
+Some instances might need 0>1, some might need -1>1, some (like switch indexes or rotation values) might need other arbitrary value ranges.
