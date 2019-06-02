@@ -1,4 +1,4 @@
-# Color Scheme
+## Color Scheme
 Grey in 3 shades?:
 * 25%
 * 50%
