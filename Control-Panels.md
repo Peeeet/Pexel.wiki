@@ -14,3 +14,10 @@ or in 4 shades?:
 
 Don't use colors for indicators? Save color for external attributes.
 Use Symbols for indicators?  Tough to do reliably in TD
+
+## States
+
+* Off
+* Hover
+* On
+* Hover On
