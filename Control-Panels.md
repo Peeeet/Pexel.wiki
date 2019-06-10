@@ -31,9 +31,9 @@ Never use 0 or 100%?  100% should be reserved for borders and text.  0% should b
 Inside a button:
 
 * Rectangle
- * background
-  * Color: 20%, 40%, 60%, 80%
-  * Alpha: 50%?
- * foreground
-  * Color: 20%, 40%, 60%, 80%
-  * Alpha: 50%?
+  * background
+    * Color: 20%, 40%, 60%, 80%
+    * Alpha: 50%?
+  * foreground
+    * Color: 20%, 40%, 60%, 80%
+    * Alpha: 50%?
