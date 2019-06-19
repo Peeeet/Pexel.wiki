@@ -28,6 +28,26 @@ Never use 0 or 100%?  100% should be reserved for borders and text.  0% should b
 * 60% - On Outside?
 * 80% - On Inside?
 
+Indicators / Symbols:
+
+* On or Off
+* Checked or Unchecked?
+* Locked or Unlocked
+* Plus or Minus
+* Up, Down, Left, Right
+* Tall(er), Short(er), Thinn(er), Wide(er)
+* Transport Controls:
+  * Play - Arrowhead pointing to the right. (pointing left for play backwards)
+  * Pause - Two vertical bars.
+  * Stop - Square or octagon.
+  * Rewind - Two Arrowheads pointing left. (three for faster)
+  * Forward - Two Arrowheads pointing right. (three for faster)
+  * Next - Vertical bar and then arrowhead pointing right?
+  * Previous - Arrowhead pointing left and then vertical bar?
+  * First - Arrowhead pointing right and then vertical bar?
+  * Last - Vertical bar and then arrowhead pointing left?
+
+
 Inside a button:
 
 * Rectangle
@@ -37,3 +57,7 @@ Inside a button:
   * foreground
     * Color: 20%, 40%, 60%, 80%
     * Alpha: 50%?
+  * border? use for inside?
+    * rounded?
+  * sizes should be even despite aspect ratio
+    * `parent().width/10` or `parent.width*0.9`
