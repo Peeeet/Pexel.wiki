@@ -53,11 +53,15 @@ Inside a button:
 * Rectangle
   * background
     * Color: 20%, 40%, 60%, 80%
-    * Alpha: 50%?
-  * foreground
+    * Alpha: 50%? Panel BG will be 100% alpha
+  * fill
     * Color: 20%, 40%, 60%, 80%
-    * Alpha: 50%?
+    * Alpha: 50%? Panel BG will be 100% alpha
   * border? use for inside?
-    * rounded?
-  * sizes should be even despite aspect ratio
-    * `parent().width/10` or `parent.width*0.9`
+    * Color:
+    * Alpha:
+    * Width:
+    * Offset:
+  * Corner Radius - probably not...
+  * Sizes - should be even, despite aspect ratio
+    * in pixels: `parent().width/10` or `parent.width*0.9`
