@@ -51,20 +51,24 @@ Indicators / Symbols:
 Inside a button:
 
 * Rectangle
-  * background
+  * Background
     * Color: 20%, 40%, 60%, 80%
     * Alpha: 50%? Panel BG will be 100% alpha
-  * fill
+  * Fill
     * Color: 20%, 40%, 60%, 80%
     * Alpha: 50%? Panel BG will be 100% alpha
-  * border? use for inside?
-    * Color:
-    * Alpha:
-    * Width:
-    * Offset:
+  * Border? use for 'inside'?
+    * Color: maybe pull from parent panel's BG Color?
+    * Alpha: 100%? or 'state'?
+    * Width: 10%? match inset but 50% offset?
+    * Offset: 50% aka 0.5 F
   * Corner Radius - probably not...
   * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit
     * TOP Resolution: `parent().width` by `parent().height`
     * Rectangle Size:
       * Width: `parent().width-(parent().width/10)`
       * Height: `parent().height-(parent().width/10)`
+
+*Text
+  * Background
+  * Fill
