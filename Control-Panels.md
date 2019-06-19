@@ -63,5 +63,6 @@ Inside a button:
     * Width:
     * Offset:
   * Corner Radius - probably not...
-  * Sizes - should be even, despite aspect ratio
-    * in pixels: `parent().width/10` or `parent.width*0.9`
+  * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit
+    * TOP res: `parent().width` by `parent().height`
+    * rect size: `parent().width-(parent().width/10)` by `parent().height-(parent().width/10)`
