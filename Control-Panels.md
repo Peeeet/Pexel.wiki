@@ -23,10 +23,12 @@ Use Symbols for indicators?  Tough to do reliably in TD
 
 Never use 0 or 100%?  100% should be reserved for borders and text.  0% should be reserved for non-existant / blank background.
 
-* 20% - Off Outside?
-* 40% - Off Inside?
-* 60% - On Outside?
-* 80% - On Inside?
+Also don't use 80% since it's too close to 100%.  So only 20%, 40%, 60%
+
+* 20% - Released Outside?
+* 40% - Released Inside?
+* 40% - Pressed Outside? if that even exists...
+* 60% - Pressed Inside?
 
 Indicators / Symbols:
 
@@ -51,23 +53,26 @@ Indicators / Symbols:
 Inside a button:
 
 * Rectangle
-  * Background
-    * Color: 20%, 40%, 60%, 80%
-    * Alpha: 50%? Panel BG will be 100% alpha
-  * Fill
-    * Color: 20%, 40%, 60%, 80%
-    * Alpha: 50%? Panel BG will be 100% alpha
-  * Border? use for 'inside'?
-    * Color: maybe pull from parent panel's BG Color?
-    * Alpha: 100%? or 'state'?
-    * Width: 10%? match inset but 50% offset?
-    * Offset: 50% aka 0.5 F
-  * Corner Radius - probably not...
-  * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit
-    * TOP Resolution: `parent().width` by `parent().height`
+  * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit and always reference 'W'
+    * TOP Resolution:
+      * W: `max(parent().width, parent().height)` Unit: Pixels
+      * H: `min(parent().height, parent().width)` Unit: Pixels
     * Rectangle Size:
-      * Width: `parent().width-(parent().width/10)`
-      * Height: `parent().height-(parent().width/10)`
+      * X: `parent().width-(parent().width/10)` Unit: Pixels
+      * Y: `parent().height-(parent().width/10)` Unit: Pixels
+  * Background
+    * Color: 0% aka Black
+    * Alpha: 50%? - Panel BGcolor will influence
+  * Fill - use for inside / pressed
+    * Color: 20%-outside, 40%-inside, 60%-inside and pressed
+      * `0.2 + (parent().panel.inside*0.2) + (parent().panel.select*0.2)`
+    * Alpha: 50%? - Panel BGcolor will influence
+  * Border - Use for state
+    * Color: 100%
+    * Alpha: 100%
+    * Width: `parent().panel.state*(min(parent().width,parent().height)/20)`
+    * Offset: 0.5 aka 50% this has border bisect edge
+  * Corner Radius - probably not...
 
 *Text
   * Background
