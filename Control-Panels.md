@@ -50,9 +50,9 @@ Indicators / Symbols:
   * Last - Vertical bar and then arrowhead pointing left?
 
 
-Inside a button:
+# Inside a button:
 
-* Rectangle
+## Rectangle
   * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit and always reference 'W'
     * TOP Resolution:
       * W: `max(parent().width, parent().height)` Unit: Pixels
@@ -72,8 +72,9 @@ Inside a button:
     * Alpha: 100%
     * Width: `parent().panel.state*(min(parent().width,parent().height)/20)`
     * Offset: 0.5 aka 50% - this has border bisect edge
-  * Corner Radius - probably not...
+  * Corner Radius - probably not... but if so:
+    * `min(parent().width,parent().height)/10`
 
-*Text
+## Text
   * Background
   * Fill
