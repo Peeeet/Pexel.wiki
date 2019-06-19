@@ -53,28 +53,33 @@ Indicators / Symbols:
 # Inside a button:
 
 ## Rectangle
-  * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit and always reference 'W'
-    * TOP Resolution:
-      * W: `max(parent().width, parent().height)` Unit: Pixels
-      * H: `min(parent().height, parent().width)` Unit: Pixels
-    * Rectangle Size:
-      * X: `parent().width-(parent().width/10)` Unit: Pixels
-      * Y: `parent().height-(parent().width/10)` Unit: Pixels
-  * Background
-    * Color: Black
-    * Alpha: 50% - Panel BGcolor will influence
-  * Fill - use for inside / pressed
-    * Color: 20%-outside, 40%-inside|pressed, 60%-inside&pressed
-      * `0.2+(parent().panel.inside*0.2)+(parent().panel.select*0.2)`
-    * Alpha: 50% - Panel BGcolor will influence
-  * Border - Use for state
-    * Color: 100%
-    * Alpha: 100%
-    * Width: `parent().panel.state*(min(parent().width,parent().height)/20)`
-    * Offset: 0.5 aka 50% - this has border bisect edge
-  * Corner Radius - probably not... but if so:
-    * `min(parent().width,parent().height)/10`
+* Sizes - should be even, despite aspect ratio, so use 'pixels' as unit and always reference 'W'
+  * TOP Resolution:
+    * W: `max(parent().width, parent().height)` Unit: Pixels
+    * H: `min(parent().height, parent().width)` Unit: Pixels
+  * Rectangle Size:
+    * X: `parent().width-(parent().width/10)` Unit: Pixels
+    * Y: `parent().height-(parent().width/10)` Unit: Pixels
+* Background
+  * Color: Black
+  * Alpha: 50% - Panel BGcolor will influence
+* Fill - use for inside / pressed
+  * Color: 20%-outside, 40%-inside|pressed, 60%-inside&pressed
+    * `0.2+(parent().panel.inside*0.2)+(parent().panel.select*0.2)`
+  * Alpha: 50% - Panel BGcolor will influence
+* Border - Use for state
+  * Color: 100%
+  * Alpha: 100%
+  * Width: `parent().panel.state*(min(parent().width,parent().height)/20)`
+  * Offset: 0.5 aka 50% - this has border bisect edge
+* Corner Radius - probably not... but if so:
+  * `min(parent().width,parent().height)/10`
 
 ## Text
-  * Background
-  * Fill
+* Background
+* Fill
+
+## Flip
+* Flip X or Flip Y (TBD?) should flip as soon as height is greater than width (hence the +1)
+  * `int(parent().height/(parent().width+1))`
+* Flop can then reference Flip as Flip will never go above 1.
