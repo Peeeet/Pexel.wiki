@@ -65,7 +65,7 @@ Inside a button:
     * Alpha: 50%? - Panel BGcolor will influence
   * Fill - use for inside / pressed
     * Color: 20%-outside, 40%-inside, 60%-inside and pressed
-      * `0.2 + (parent().panel.inside*0.2) + (parent().panel.select*0.2)`
+      * `0.2+(parent().panel.inside*0.2)+(parent().panel.select*0.2)`
     * Alpha: 50%? - Panel BGcolor will influence
   * Border - Use for state
     * Color: 100%
