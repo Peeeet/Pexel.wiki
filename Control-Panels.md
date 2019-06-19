@@ -61,17 +61,17 @@ Inside a button:
       * X: `parent().width-(parent().width/10)` Unit: Pixels
       * Y: `parent().height-(parent().width/10)` Unit: Pixels
   * Background
-    * Color: 0% aka Black
-    * Alpha: 50%? - Panel BGcolor will influence
+    * Color: Black
+    * Alpha: 50% - Panel BGcolor will influence
   * Fill - use for inside / pressed
-    * Color: 20%-outside, 40%-inside, 60%-inside and pressed
+    * Color: 20%-outside, 40%-inside|pressed, 60%-inside&pressed
       * `0.2+(parent().panel.inside*0.2)+(parent().panel.select*0.2)`
-    * Alpha: 50%? - Panel BGcolor will influence
+    * Alpha: 50% - Panel BGcolor will influence
   * Border - Use for state
     * Color: 100%
     * Alpha: 100%
     * Width: `parent().panel.state*(min(parent().width,parent().height)/20)`
-    * Offset: 0.5 aka 50% this has border bisect edge
+    * Offset: 0.5 aka 50% - this has border bisect edge
   * Corner Radius - probably not...
 
 *Text
