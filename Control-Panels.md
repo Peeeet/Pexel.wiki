@@ -94,3 +94,14 @@ Indicators / Symbols:
 * Flip X or Flip Y (TBD?) should flip as soon as height is greater than width (hence the +1)
   * `int(parent().height/(parent().width+1))`
 * Flop can then reference Flip as Flip will never go above 1.
+
+# Slider
+Based off "SliderType" parameter.  Should be either a horizontal, vertical, or combo of both bars (for UV) that use same rounding (but also work as square). Use add TOP to add both, have alpha of both be half of each, still need to figure out how to add fill alphas.
+
+Slidertype will change which bar shows up and whether one or two channels come out the chop output. Channel names should be panle name plus U or V?
+
+Need to figure out how to get bars to stay inside panel rather than going to edge?
+
+Right click centers both to 0.5?
+
+Text will be the only thing that flips based only on panel size, irregardless of U or V
