@@ -4,7 +4,7 @@ All Control Panel TOPs Common page:
 * NOT using **Global Res Multiplier (reserved for generators only)**
 * Aspect: Resolution
 * Smoothness: **Interpolate (reserved for Panels)**
-* Fill doesn't matter? just 'Fill'
+* Fill doesn't matter? just 'Fill'?
 * Pixel Format: 8-bit fixed RGBA
 
 ## Color Scheme
