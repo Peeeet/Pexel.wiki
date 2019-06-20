@@ -50,7 +50,7 @@ Indicators / Symbols:
   * Last - Vertical bar and then arrowhead pointing left?
 
 
-# Inside a button:
+# Button:
 
 ## Rectangle
 * Sizes - should be even, despite aspect ratio, so use 'pixels' as unit and always reference 'W'
@@ -76,8 +76,10 @@ Indicators / Symbols:
   * `min(parent().width,parent().height)/10`
 
 ## Text
-* Background
-* Fill
+* Text: `parent().base.replace('_',' ')`
+* Word Wrap: On
+* Size: Always Auto-Fit
+* Space: `min(parent().width,parent().height)/5`
 
 ## Flip
 * Flip X or Flip Y (TBD?) should flip as soon as height is greater than width (hence the +1)
