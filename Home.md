@@ -7,13 +7,13 @@ I think.
 
 ## Input
 ### [[CONtrol|Control]]
-* MIDI Controller Input
+* [[MIDI Controller Input|Control-MIDI]]
   * [[APC40 Mk II|APC40II]]
   * Behringer X-Touch
   * Korg NanoKontrol
   * Akai MIDImix
 * DMX / Lighting Console Input
-* Touchscreen stuff (Panel Comps)
+* [[Control Panels|Control-Panels]]
 * OSC Input?
 
 ### Source:
