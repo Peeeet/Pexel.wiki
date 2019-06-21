@@ -8,7 +8,7 @@ I think.
 ## Input
 ### [[CONtrol|Control]]
 * [[MIDI Controller Input|Control-MIDI]]
-  * [[APC40 Mk II|APC40II]]
+  * [[APC40 Mk II|Control-MIDI-APC40II]]
   * Behringer X-Touch
   * Korg NanoKontrol
   * Akai MIDImix
